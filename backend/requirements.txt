@@ -1,0 +1,30 @@
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+alembic
+psycopg[binary]
+
+# Configuration
+python-dotenv
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# File uploads
+python-multipart
+
+# PDF processing
+pypdf
+
+# AI
+openai
+
+# HTTP requests
+httpx
+
+# Validation
+pydantic
+pydantic-settings
